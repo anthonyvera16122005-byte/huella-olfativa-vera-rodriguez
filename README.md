@@ -20,8 +20,6 @@ Presentación web en HTML5 que resume lo aprendido en cada unidad del curso de A
 
 🔗 **Ver en línea:** https://anthonyvera16122005-byte.github.io/huella-olfativa-vera-rodriguez/
 
-📄 **Resumen en PDF:** [resumen-curso.pdf](resumen-curso.pdf)
-
 ## Estructura
 
 ```
